@@ -17,7 +17,7 @@ Provide a showcase of Callibrity’s competencies with certain toolsets.
 
 Callibrity builds an Intranet Site. This site will be for internal use only except where deemed appropriate.
 
-###Feature Ideas:
+### Feature Ideas:
 * People Page
 * Callibrity website is going through a refresh and the people page will be removed. It would be nice to have something internal still. Employees can provide their own pictures so we don’t have to worry about professional headshots.
 * Ability for employees to login and edit their own page
