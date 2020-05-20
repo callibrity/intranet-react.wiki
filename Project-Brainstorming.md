@@ -15,7 +15,7 @@
 * Start of new hires
 * Link to pictures of past events - more consistent place for event pictures would be nice
 * Somehow integrate with room availability
-* Google calendar sounds like best "backend" option - currently an "Events" google calendar that could be considered
+* Google calendar sounds like best "backend" option - an "Events" google calendar exists that could be considered
 * Automatically messaging to slack based on events, anniversaries, etc.
 
 ### People page
