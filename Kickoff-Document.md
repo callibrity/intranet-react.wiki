@@ -1,4 +1,4 @@
-[https://docs.google.com/document/d/11mj9MDUT6P0piF6UWOwueuc8XePjXNRQRzDwk715HB0/edit](Document in google drive)
+[Document in Google Drive](https://docs.google.com/document/d/11mj9MDUT6P0piF6UWOwueuc8XePjXNRQRzDwk715HB0/edit)
 
 # Intranet Project
 
